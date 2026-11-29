@@ -1,6 +1,6 @@
 # Hi, I'm Kenneth Michael Kalu 👋
 
-Operations professional moving into **business and data analytics**, based in Oberhausen, Germany.M.Sc. International Economics and Management (University of Paderborn), with experience as a Business Analyst (Werkstudent) at Bünting Group and in logistics operations as a Team Lead and Dispatch Coordinator.
+Operations professional moving into **business and data analytics**, based in Oberhausen, Germany. M.Sc. International Economics and Management (University of Paderborn), with experience as a Business Analyst (Werkstudent) at Bünting Group and in logistics operations as a Team Lead and Dispatch Coordinator.
 
 🎯 **Looking for:** Business Analyst, Data Analyst, Project Coordinator or Operations roles in Germany.
 
